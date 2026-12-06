@@ -1,0 +1,38 @@
+# ---- Visual Studio / .NET ----
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+publish/
+PublishProfiles/*.pubxml.user
+
+# ---- Secrets (never commit these) ----
+appsettings.*.local.json
+*.pfx
+
+# ---- Node / React / Jest ----
+node_modules/
+npm-debug.log*
+coverage/
+
+# React build output: created by "npm run build" (and by every Visual Studio build)
+SchoolPortal.Api/wwwroot/
+
+# NOTE: the scaffolded Models/*.cs and Data/SchoolPortalDbFirstContext.cs ARE committed.
+
+# ---- OS ----
+Thumbs.db
+.DS_Store
