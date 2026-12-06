@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.37516.0 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolPortal.Api", "SchoolPortal.Api\SchoolPortal.Api.csproj", "{2E731BC5-DC29-478C-B268-F69118BE9A09}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolPortal.Api.Tests", "SchoolPortal.Api.Tests\SchoolPortal.Api.Tests.csproj", "{3F164ECE-34EC-4289-A698-53AFC136D682}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{2E731BC5-DC29-478C-B268-F69118BE9A09}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2E731BC5-DC29-478C-B268-F69118BE9A09}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2E731BC5-DC29-478C-B268-F69118BE9A09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F164ECE-34EC-4289-A698-53AFC136D682}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F164ECE-34EC-4289-A698-53AFC136D682}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F164ECE-34EC-4289-A698-53AFC136D682}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F164ECE-34EC-4289-A698-53AFC136D682}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
