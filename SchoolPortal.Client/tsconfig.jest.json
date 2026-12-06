@@ -1,0 +1,9 @@
+{
+  // Jest runs in Node, which needs CommonJS modules. ts-jest uses this file.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "isolatedModules": false
+  }
+}
